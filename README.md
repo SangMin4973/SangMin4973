@@ -23,6 +23,4 @@ RAG / LLM: Python, LangChain, ChromaDB, GPT-4o, Qwen3-4B
 Computer Vision: PyTorch, YOLOv8, OpenCV  
 Backend / Data: FastAPI, Flask, MariaDB, SQLite, Docker
 
-#### portfolil
-
-https://sangmin4973.github.io/
+#### portfolil : https://sangmin4973.github.io/
